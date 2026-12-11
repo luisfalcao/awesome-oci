@@ -1,0 +1,12 @@
+---
+- name: List OCI regions
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  tasks:
+    - name: Query regions
+      oracle.oci.oci_identity_region_facts:
+      register: result
+    - name: Show regions
+      ansible.builtin.debug:
+        var: result.regions

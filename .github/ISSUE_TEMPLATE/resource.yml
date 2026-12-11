@@ -1,0 +1,16 @@
+name: Suggest a resource
+description: Recommend a public OCI resource
+title: "Resource: "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Resource URL
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Description and proposed category
+    validations:
+      required: true

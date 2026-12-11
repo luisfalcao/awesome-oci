@@ -1,0 +1,14 @@
+name: Broken link
+description: Report an outdated or broken link
+title: "Broken link: "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Affected link
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Suggested replacement (optional)
